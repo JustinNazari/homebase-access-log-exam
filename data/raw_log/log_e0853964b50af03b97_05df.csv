@@ -1,0 +1,25 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-16T07:22:15,6484,AccessAttempt,HB-10055,Marco Okafor,false,Granted,Valid credentials
+2026-04-16T07:46:41,6485,AccessAttempt,HB-10015,Harriet Lindgren,true,Granted,Valid credentials
+2026-04-16T08:12:16,6486,AccessAttempt,HB-10102,Elliot Fong,true,Granted,Valid credentials
+2026-04-16T08:37:23,6487,AccessAttempt,HB-10006,Diego Zhao,false,Granted,Valid credentials
+2026-04-16T08:56:23,6488,AccessAttempt,HB-10147,Maeve Okafor,false,Granted,Valid credentials
+2026-04-16T10:27:20,6489,AccessAttempt,HB-10083,Theo Quintero,true,Granted,Valid credentials
+2026-04-16T11:21:30,6490,AccessAttempt,HB-10006,Diego Zhao,false,Granted,Valid credentials
+2026-04-16T11:30:14,6491,AccessAttempt,HB-10054,Mina Yamada,true,Granted,Valid credentials
+2026-04-16T11:40:50,6492,AccessAttempt,HB-10131,Farah Bauer,true,Granted,Valid credentials
+2026-04-16T11:41:50,6493,AccessAttempt,HB-10013,Wes Uzun,false,Granted,Valid credentials
+2026-04-16T11:51:14,6494,AccessAttempt,HB-10066,Noor Dyson,false,Granted,Valid credentials
+2026-04-16T12:20:05,6495,AccessAttempt,HB-10006,Diego Zhao,false,Granted,Valid credentials
+2026-04-16T14:00:37,6496,AccessAttempt,HB-10055,Marco Okafor,false,Granted,Valid credentials
+2026-04-16T15:26:50,6497,AccessAttempt,HB-10149,Delia Patel,false,Granted,Valid credentials
+2026-04-16T15:49:57,6498,AccessAttempt,HB-10071,Oscar Alvarez,true,Granted,Valid credentials
+2026-04-16T16:20:54,6499,AccessAttempt,HB-10102,Elliot Fong,false,Granted,Valid credentials
+2026-04-16T16:57:43,6500,AccessAttempt,HB-10115,Priya Pereira,false,Granted,Valid credentials
+2026-04-16T17:02:58,6501,AccessAttempt,HB-10123,Uma Okafor,false,Granted,Valid credentials
+2026-04-16T17:08:30,6502,AccessAttempt,HB-10043,Sienna Vaughn,false,Granted,Valid credentials
+2026-04-16T17:38:31,6503,AccessAttempt,HB-10144,Sienna Singh,false,Granted,Valid credentials
+2026-04-16T17:54:01,6504,AccessAttempt,HB-10013,Wes Uzun,false,Granted,Valid credentials
+2026-04-16T17:56:36,6505,AccessAttempt,HB-10123,Uma Okafor,true,Granted,Valid credentials
+2026-04-16T18:01:54,6506,AccessAttempt,HB-10119,Quinn Walsh,true,Granted,Valid credentials
+2026-04-16T18:02:32,6507,AccessAttempt,HB-10055,Marco Okafor,true,Granted,Valid credentials

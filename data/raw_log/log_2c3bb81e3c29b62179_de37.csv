@@ -1,0 +1,9 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-14T07:43:09,8831,AccessAttempt,HB-10064,Uma Yamada,false,Granted,Valid credentials
+2026-04-14T08:51:42,8832,AccessAttempt,HB-10027,Sana Chen,false,Granted,Valid credentials
+2026-04-14T08:57:07,8833,AccessAttempt,HB-10148,Yara Alvarez,false,Granted,Valid credentials
+2026-04-14T09:57:51,8834,AccessAttempt,HB-10099,Ezra Yamada,false,Granted,Valid credentials
+2026-04-14T12:15:24,8835,AccessAttempt,HB-10077,Wes Tanaka,true,Granted,Valid credentials
+2026-04-14T12:35:26,8836,AccessAttempt,HB-10099,Ezra Yamada,true,Granted,Valid credentials
+2026-04-14T13:27:58,8837,AccessAttempt,HB-10072,Keiko Rossi,false,Granted,Valid credentials
+2026-04-14T16:24:17,8838,AccessAttempt,HB-10148,Yara Alvarez,false,Granted,Valid credentials

@@ -1,0 +1,14 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-15T08:32:10,2279,AccessAttempt,HB-10036,Gabriel Elkin,true,Granted,Valid credentials
+2026-04-15T08:36:34,2280,AccessAttempt,HB-10091,Rhea Abioye,false,Granted,Valid credentials
+2026-04-15T08:53:16,2281,AccessAttempt,HB-10081,Maeve Khalid,true,Granted,Valid credentials
+2026-04-15T09:51:52,2282,AccessAttempt,HB-10091,Rhea Abioye,true,Granted,Valid credentials
+2026-04-15T10:13:27,2283,AccessAttempt,HB-10124,Marco Costa,true,Granted,Valid credentials
+2026-04-15T11:07:38,2284,AccessAttempt,HB-10148,Yara Alvarez,true,Granted,Valid credentials
+2026-04-15T11:31:53,2285,AccessAttempt,HB-10036,Gabriel Elkin,false,Granted,Valid credentials
+2026-04-15T12:25:09,2286,AccessAttempt,HB-10039,Quinn Quintero,false,Granted,Valid credentials
+2026-04-15T15:16:54,2287,AccessAttempt,HB-10079,Zoe Dyson,true,Granted,Valid credentials
+2026-04-15T16:41:15,2288,AccessAttempt,HB-10039,Quinn Quintero,false,Granted,Valid credentials
+2026-04-15T17:13:44,2289,AccessAttempt,HB-10091,Rhea Abioye,true,Granted,Valid credentials
+2026-04-15T17:40:35,2290,AccessAttempt,HB-10064,Uma Yamada,false,Granted,Valid credentials
+2026-04-15T18:52:59,2291,AccessAttempt,HB-10081,Maeve Khalid,true,Granted,Valid credentials

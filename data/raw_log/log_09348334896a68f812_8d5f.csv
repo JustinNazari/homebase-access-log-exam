@@ -1,0 +1,16 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-17T08:49:27,3069,AccessAttempt,HB-10092,Marco Patel,true,Granted,Valid credentials
+2026-04-17T09:32:38,3070,AccessAttempt,HB-10016,Theo Pereira,true,Granted,Valid credentials
+2026-04-17T11:22:52,3071,AccessAttempt,HB-10046,Paola Pereira,true,Granted,Valid credentials
+2026-04-17T11:57:58,3072,AccessAttempt,HB-10049,Luca Okafor,false,Granted,Valid credentials
+2026-04-17T12:03:13,3073,AccessAttempt,HB-10051,Omar Abioye,false,Granted,Valid credentials
+2026-04-17T12:25:40,3074,AccessAttempt,HB-10116,Xiomara Elkin,true,Granted,Valid credentials
+2026-04-17T12:53:41,3075,AccessAttempt,HB-10049,Luca Okafor,false,Granted,Valid credentials
+2026-04-17T13:23:48,3076,AccessAttempt,HB-10116,Xiomara Elkin,false,Granted,Valid credentials
+2026-04-17T13:28:33,3077,AccessAttempt,HB-10092,Marco Patel,false,Granted,Valid credentials
+2026-04-17T14:16:39,3078,AccessAttempt,HB-10086,Jonas Okafor,false,Granted,Valid credentials
+2026-04-17T14:19:18,3079,AccessAttempt,HB-10116,Xiomara Elkin,false,Granted,Valid credentials
+2026-04-17T15:58:26,3080,AccessAttempt,HB-10108,Aarav Vaughn,true,Granted,Valid credentials
+2026-04-17T16:37:37,3081,AccessAttempt,HB-10040,Sienna Alvarez,false,Granted,Valid credentials
+2026-04-17T16:42:18,3082,AccessAttempt,HB-10085,Omar Abioye,false,Granted,Valid credentials
+2026-04-17T18:48:40,3083,AccessAttempt,HB-10085,Omar Abioye,true,Granted,Valid credentials

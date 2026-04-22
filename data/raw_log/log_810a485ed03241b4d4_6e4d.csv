@@ -1,0 +1,12 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-14T07:10:04,1842,AccessAttempt,HB-10116,Xiomara Elkin,true,Granted,Valid credentials
+2026-04-14T08:18:23,1843,AccessAttempt,HB-10026,Levi Alvarez,true,Granted,Valid credentials
+2026-04-14T08:29:42,1844,AccessAttempt,HB-10014,Iris Tanaka,true,Granted,Valid credentials
+2026-04-14T10:53:44,1845,AccessAttempt,HB-10113,Desmond Dyson,false,Granted,Valid credentials
+2026-04-14T11:30:58,1846,AccessAttempt,HB-10000,Harriet Singh,false,Granted,Valid credentials
+2026-04-14T11:57:59,1847,AccessAttempt,HB-10016,Theo Pereira,true,Granted,Valid credentials
+2026-04-14T12:27:35,1848,AccessAttempt,HB-10014,Iris Tanaka,false,Granted,Valid credentials
+2026-04-14T12:39:35,1849,AccessAttempt,HB-10040,Sienna Alvarez,false,Granted,Valid credentials
+2026-04-14T13:29:59,1850,AccessAttempt,HB-10069,Ezra Tanaka,false,Granted,Valid credentials
+2026-04-14T13:42:10,1851,AccessAttempt,HB-10134,Sienna Dyson,false,Granted,Valid credentials
+2026-04-14T18:43:19,1852,AccessAttempt,HB-10000,Harriet Singh,true,Granted,Valid credentials

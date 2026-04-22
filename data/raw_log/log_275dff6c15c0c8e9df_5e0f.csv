@@ -1,0 +1,14 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-16T08:07:22,6634,AccessAttempt,HB-10098,Lena Vaughn,false,Granted,Valid credentials
+2026-04-16T08:31:09,6635,AccessAttempt,HB-10110,Rhea Nakamura,true,Granted,Valid credentials
+2026-04-16T08:35:13,6636,AccessAttempt,HB-10101,Levi Fraser,false,Granted,Valid credentials
+2026-04-16T08:47:18,6637,AccessAttempt,HB-10145,Keiko Zhao,true,Granted,Valid credentials
+2026-04-16T11:08:49,6638,AccessAttempt,HB-10022,Amir Lindgren,true,Granted,Valid credentials
+2026-04-16T11:21:03,6639,AccessAttempt,HB-10110,Rhea Nakamura,true,Granted,Valid credentials
+2026-04-16T12:24:36,6640,AccessAttempt,HB-10095,Zoe Fraser,false,Granted,Valid credentials
+2026-04-16T13:07:08,6641,AccessAttempt,HB-10134,Sienna Dyson,false,Granted,Valid credentials
+2026-04-16T13:26:06,6642,AccessAttempt,HB-10095,Zoe Fraser,true,Granted,Valid credentials
+2026-04-16T15:38:58,6643,AccessAttempt,HB-10042,Maeve Xu,true,Granted,Valid credentials
+2026-04-16T16:20:36,6644,AccessAttempt,HB-10109,Diego Bauer,true,Granted,Valid credentials
+2026-04-16T18:52:16,6645,AccessAttempt,HB-10022,Amir Lindgren,false,Granted,Valid credentials
+2026-04-16T18:55:40,6646,AccessAttempt,HB-10098,Lena Vaughn,false,Granted,Valid credentials

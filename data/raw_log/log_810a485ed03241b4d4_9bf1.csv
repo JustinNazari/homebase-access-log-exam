@@ -1,0 +1,11 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-15T08:00:58,8856,AccessAttempt,HB-10092,Marco Patel,true,Granted,Valid credentials
+2026-04-15T10:01:25,8857,AccessAttempt,HB-10026,Levi Alvarez,false,Granted,Valid credentials
+2026-04-15T10:30:09,8858,AccessAttempt,HB-10035,Harriet Elkin,false,Granted,Valid credentials
+2026-04-15T10:40:37,8859,AccessAttempt,HB-10016,Theo Pereira,true,Granted,Valid credentials
+2026-04-15T15:32:47,8860,AccessAttempt,HB-10000,Harriet Singh,false,Granted,Valid credentials
+2026-04-15T15:37:56,8861,AccessAttempt,HB-10016,Theo Pereira,true,Granted,Valid credentials
+2026-04-15T15:40:35,8862,AccessAttempt,HB-10014,Iris Tanaka,true,Granted,Valid credentials
+2026-04-15T17:24:36,8863,AccessAttempt,HB-10029,Wes Dagher,true,Granted,Valid credentials
+2026-04-15T17:33:43,8864,AccessAttempt,HB-10051,Omar Abioye,true,Granted,Valid credentials
+2026-04-15T18:53:53,8865,AccessAttempt,HB-10063,Jonas Ortega,false,Granted,Valid credentials

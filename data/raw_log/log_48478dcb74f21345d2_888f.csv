@@ -1,0 +1,27 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-14T09:28:33,3085,AccessAttempt,HB-10080,Yusuf Pereira,true,Denied,Restricted time
+2026-04-14T10:16:45,3086,AccessAttempt,HB-10137,Sienna Abioye,true,Granted,Valid credentials
+2026-04-14T10:51:43,3087,AccessAttempt,HB-10031,Xiomara Uzun,true,Denied,Restricted time
+2026-04-14T11:16:28,3088,AccessAttempt,HB-10059,Soren Yamada,true,Granted,Valid credentials
+2026-04-14T11:25:41,3089,AccessAttempt,HB-10037,Gabriel Pereira,true,Granted,Valid credentials
+2026-04-14T11:28:59,3090,AccessAttempt,HB-10080,Yusuf Pereira,true,Granted,Valid credentials
+2026-04-14T12:02:57,3091,AccessAttempt,HB-10019,Luca Xu,true,Granted,Valid credentials
+2026-04-14T12:19:05,3092,AccessAttempt,HB-10076,Maeve Fong,true,Granted,Valid credentials
+2026-04-14T12:25:48,3093,AccessAttempt,HB-10070,Vera Elkin,false,Granted,Valid credentials
+2026-04-14T13:04:29,3094,AccessAttempt,HB-10076,Maeve Fong,false,Granted,Valid credentials
+2026-04-14T13:05:35,3095,AccessAttempt,HB-10062,Jonas Harper,true,Granted,Valid credentials
+2026-04-14T13:22:00,3096,AccessAttempt,HB-10030,Mina Quintero,true,Granted,Valid credentials
+2026-04-14T13:34:43,3097,AccessAttempt,HB-10093,Elliot Vaughn,true,Granted,Valid credentials
+2026-04-14T13:54:46,3098,AccessAttempt,HB-10104,Iris Yamada,false,Granted,Valid credentials
+2026-04-14T15:40:23,3099,AccessAttempt,HB-10117,Maeve Yamada,false,Granted,Valid credentials
+2026-04-14T15:51:44,3100,AccessAttempt,HB-10031,Xiomara Uzun,true,Granted,Valid credentials
+2026-04-14T16:17:24,3101,AccessAttempt,HB-10012,Ezra Elkin,false,Granted,Valid credentials
+2026-04-14T16:23:57,3102,AccessAttempt,HB-10137,Sienna Abioye,true,Granted,Valid credentials
+2026-04-14T16:41:32,3103,AccessAttempt,HB-10019,Luca Xu,true,Granted,Valid credentials
+2026-04-14T16:48:49,3104,AccessAttempt,HB-10059,Soren Yamada,false,Granted,Valid credentials
+2026-04-14T17:07:55,3105,AccessAttempt,HB-10031,Xiomara Uzun,true,Granted,Valid credentials
+2026-04-14T17:11:15,3106,AccessAttempt,HB-10100,Gabriel Costa,true,Granted,Valid credentials
+2026-04-14T17:31:45,3107,AccessAttempt,HB-10076,Maeve Fong,false,Granted,Valid credentials
+2026-04-14T18:13:51,3108,AccessAttempt,HB-10104,Iris Yamada,true,Granted,Valid credentials
+2026-04-14T18:19:38,3109,AccessAttempt,HB-10062,Jonas Harper,true,Granted,Valid credentials
+2026-04-14T18:19:57,3110,AccessAttempt,HB-10047,Sienna Quintero,true,Granted,Valid credentials

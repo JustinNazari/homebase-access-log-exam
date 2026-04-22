@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "homebase-access-logs"
+version = "0.1.0"
+description = "Homebase access log analysis"
+authors = ["Homebase Security"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pandas = "^2.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+markers = [
+    "display_name: human-readable test name",
+]

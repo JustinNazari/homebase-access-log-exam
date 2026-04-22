@@ -1,0 +1,22 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-14T07:29:14,5804,AccessAttempt,HB-10092,Marco Patel,true,Granted,Valid credentials
+2026-04-14T07:38:49,5805,AccessAttempt,HB-10075,Delia Khalid,false,Granted,Valid credentials
+2026-04-14T08:03:53,5806,AccessAttempt,HB-10020,Paola Rossi,false,Granted,Valid credentials
+2026-04-14T08:09:50,5807,AccessAttempt,HB-10051,Omar Abioye,true,Granted,Valid credentials
+2026-04-14T08:12:37,5808,AccessAttempt,HB-10000,Harriet Singh,true,Granted,Valid credentials
+2026-04-14T08:19:09,5809,AccessAttempt,HB-10020,Paola Rossi,false,Granted,Valid credentials
+2026-04-14T08:39:55,5810,AccessAttempt,HB-10016,Theo Pereira,false,Granted,Valid credentials
+2026-04-14T08:43:13,5811,AccessAttempt,HB-10040,Sienna Alvarez,true,Granted,Valid credentials
+2026-04-14T08:44:48,5812,AccessAttempt,HB-10029,Wes Dagher,true,Granted,Valid credentials
+2026-04-14T09:01:09,5813,AccessAttempt,HB-10092,Marco Patel,true,Granted,Valid credentials
+2026-04-14T09:56:13,5814,AccessAttempt,HB-10092,Marco Patel,true,Granted,Valid credentials
+2026-04-14T09:59:57,5815,AccessAttempt,HB-10075,Delia Khalid,true,Granted,Valid credentials
+2026-04-14T10:59:34,5816,AccessAttempt,HB-10000,Harriet Singh,true,Granted,Valid credentials
+2026-04-14T12:46:32,5817,AccessAttempt,HB-10049,Luca Okafor,false,Granted,Valid credentials
+2026-04-14T13:11:07,5818,AccessAttempt,HB-10116,Xiomara Elkin,false,Granted,Valid credentials
+2026-04-14T13:42:00,5819,AccessAttempt,HB-10134,Sienna Dyson,false,Granted,Valid credentials
+2026-04-14T14:25:11,5820,AccessAttempt,HB-10085,Omar Abioye,true,Granted,Valid credentials
+2026-04-14T15:40:25,5821,AccessAttempt,HB-10069,Ezra Tanaka,true,Denied,Restricted time
+2026-04-14T15:53:14,5822,AccessAttempt,HB-10051,Omar Abioye,true,Granted,Valid credentials
+2026-04-14T18:09:07,5823,AccessAttempt,HB-10029,Wes Dagher,true,Granted,Valid credentials
+2026-04-14T18:38:54,5824,AccessAttempt,HB-10014,Iris Tanaka,true,Granted,Valid credentials

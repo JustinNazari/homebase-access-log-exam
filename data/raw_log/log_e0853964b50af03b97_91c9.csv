@@ -1,0 +1,26 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-14T07:11:25,3917,AccessAttempt,HB-10119,Quinn Walsh,false,Granted,Valid credentials
+2026-04-14T07:56:53,3918,AccessAttempt,HB-10015,Harriet Lindgren,true,Granted,Valid credentials
+2026-04-14T08:11:14,3919,AccessAttempt,HB-10082,Yara Ortega,false,Granted,Valid credentials
+2026-04-14T08:17:48,3920,AccessAttempt,HB-10004,Mina Xu,false,Granted,Valid credentials
+2026-04-14T09:15:41,3921,AccessAttempt,HB-10043,Sienna Vaughn,true,Granted,Valid credentials
+2026-04-14T09:29:49,3922,AccessAttempt,HB-10107,Bea Abioye,true,Granted,Valid credentials
+2026-04-14T10:04:20,3923,AccessAttempt,HB-10013,Wes Uzun,false,Granted,Valid credentials
+2026-04-14T10:41:22,3924,AccessAttempt,HB-10147,Maeve Okafor,true,Granted,Valid credentials
+2026-04-14T11:08:41,3925,AccessAttempt,HB-10083,Theo Quintero,true,Denied,Restricted time
+2026-04-14T12:05:56,3926,AccessAttempt,HB-10097,Yara Abioye,false,Granted,Valid credentials
+2026-04-14T12:34:47,3927,AccessAttempt,HB-10119,Quinn Walsh,false,Granted,Valid credentials
+2026-04-14T13:43:45,3928,AccessAttempt,HB-10071,Oscar Alvarez,false,Granted,Valid credentials
+2026-04-14T14:00:57,3929,AccessAttempt,HB-10119,Quinn Walsh,false,Granted,Valid credentials
+2026-04-14T14:12:24,3930,AccessAttempt,HB-10133,Bea Elkin,true,Granted,Valid credentials
+2026-04-14T14:23:19,3931,AccessAttempt,HB-10015,Harriet Lindgren,false,Granted,Valid credentials
+2026-04-14T14:33:33,3932,AccessAttempt,HB-10107,Bea Abioye,false,Granted,Valid credentials
+2026-04-14T15:05:00,3933,AccessAttempt,HB-10043,Sienna Vaughn,false,Granted,Valid credentials
+2026-04-14T16:13:41,3934,AccessAttempt,HB-10082,Yara Ortega,false,Granted,Valid credentials
+2026-04-14T16:31:27,3935,AccessAttempt,HB-10066,Noor Dyson,false,Granted,Valid credentials
+2026-04-14T16:37:26,3936,AccessAttempt,HB-10131,Farah Bauer,true,Granted,Valid credentials
+2026-04-14T16:53:55,3937,AccessAttempt,HB-10149,Delia Patel,true,Granted,Valid credentials
+2026-04-14T17:08:02,3938,AccessAttempt,HB-10071,Oscar Alvarez,false,Granted,Valid credentials
+2026-04-14T17:16:15,3939,AccessAttempt,HB-10097,Yara Abioye,true,Granted,Valid credentials
+2026-04-14T18:14:01,3940,AccessAttempt,HB-10006,Diego Zhao,true,Granted,Valid credentials
+2026-04-14T18:58:40,3941,AccessAttempt,HB-10083,Theo Quintero,false,Granted,Valid credentials

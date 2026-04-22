@@ -1,0 +1,15 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-16T07:13:18,9266,AccessAttempt,HB-10091,Rhea Abioye,true,Granted,Valid credentials
+2026-04-16T07:50:19,9267,AccessAttempt,HB-10036,Gabriel Elkin,true,Granted,Valid credentials
+2026-04-16T07:53:41,9268,AccessAttempt,HB-10128,Hana Moreau,true,Granted,Valid credentials
+2026-04-16T08:39:28,9269,AccessAttempt,HB-10027,Sana Chen,false,Granted,Valid credentials
+2026-04-16T09:20:26,9270,AccessAttempt,HB-10091,Rhea Abioye,false,Granted,Valid credentials
+2026-04-16T09:26:44,9271,AccessAttempt,HB-10124,Marco Costa,false,Denied,Restricted time
+2026-04-16T10:50:57,9272,AccessAttempt,HB-10087,Amir Rossi,true,Granted,Valid credentials
+2026-04-16T11:23:11,9273,AccessAttempt,HB-10079,Zoe Dyson,false,Granted,Valid credentials
+2026-04-16T11:23:52,9274,AccessAttempt,HB-10081,Maeve Khalid,true,Granted,Valid credentials
+2026-04-16T12:28:27,9275,AccessAttempt,HB-10087,Amir Rossi,true,Granted,Valid credentials
+2026-04-16T13:01:23,9276,AccessAttempt,HB-10087,Amir Rossi,false,Granted,Valid credentials
+2026-04-16T13:47:41,9277,AccessAttempt,HB-10124,Marco Costa,false,Granted,Valid credentials
+2026-04-16T14:25:03,9278,AccessAttempt,HB-10077,Wes Tanaka,true,Granted,Valid credentials
+2026-04-16T14:32:23,9279,AccessAttempt,HB-10106,Xiomara Alvarez,false,Granted,Valid credentials

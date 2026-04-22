@@ -1,0 +1,17 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-14T07:50:57,1865,AccessAttempt,HB-10042,Maeve Xu,false,Denied,Restricted time
+2026-04-14T08:12:16,1866,AccessAttempt,HB-10145,Keiko Zhao,true,Granted,Valid credentials
+2026-04-14T08:29:49,1867,AccessAttempt,HB-10132,Desmond Okafor,false,Granted,Valid credentials
+2026-04-14T08:31:48,1868,AccessAttempt,HB-10145,Keiko Zhao,false,Granted,Valid credentials
+2026-04-14T10:37:29,1869,AccessAttempt,HB-10109,Diego Bauer,true,Granted,Valid credentials
+2026-04-14T11:23:48,1870,AccessAttempt,HB-10023,Zoe Walsh,true,Granted,Valid credentials
+2026-04-14T11:35:52,1871,AccessAttempt,HB-10042,Maeve Xu,true,Granted,Valid credentials
+2026-04-14T11:41:37,1872,AccessAttempt,HB-10110,Rhea Nakamura,false,Granted,Valid credentials
+2026-04-14T14:15:52,1873,AccessAttempt,HB-10078,Iris Uzun,true,Granted,Valid credentials
+2026-04-14T14:53:47,1874,AccessAttempt,HB-10120,Wes Bauer,false,Granted,Valid credentials
+2026-04-14T15:06:53,1875,AccessAttempt,HB-10042,Maeve Xu,false,Granted,Valid credentials
+2026-04-14T15:13:21,1876,AccessAttempt,HB-10056,Anika Elkin,false,Granted,Valid credentials
+2026-04-14T15:57:09,1877,AccessAttempt,HB-10022,Amir Lindgren,false,Granted,Valid credentials
+2026-04-14T17:50:35,1878,AccessAttempt,HB-10132,Desmond Okafor,false,Granted,Valid credentials
+2026-04-14T18:17:07,1879,AccessAttempt,HB-10095,Zoe Fraser,true,Granted,Valid credentials
+2026-04-14T18:57:25,1880,AccessAttempt,HB-10098,Lena Vaughn,false,Granted,Valid credentials

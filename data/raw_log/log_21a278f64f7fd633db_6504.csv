@@ -1,0 +1,25 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-17T07:31:21,1559,AccessAttempt,HB-10074,Aarav Bauer,true,Granted,Valid credentials
+2026-04-17T07:40:50,1560,AccessAttempt,HB-10003,Sana Nakamura,true,Granted,Valid credentials
+2026-04-17T08:09:50,1561,AccessAttempt,HB-10008,Jonas Moreau,false,Granted,Valid credentials
+2026-04-17T08:37:39,1562,AccessAttempt,HB-10084,Desmond Abioye,false,Granted,Valid credentials
+2026-04-17T09:23:11,1563,AccessAttempt,HB-10028,Rhea Alvarez,true,Granted,Valid credentials
+2026-04-17T10:11:17,1564,AccessAttempt,HB-10060,Mina Pereira,false,Granted,Valid credentials
+2026-04-17T10:48:38,1565,AccessAttempt,HB-10048,Ezra Dagher,false,Granted,Valid credentials
+2026-04-17T11:02:21,1566,AccessAttempt,HB-10060,Mina Pereira,false,Granted,Valid credentials
+2026-04-17T11:25:54,1567,AccessAttempt,HB-10126,Marco Abioye,true,Granted,Valid credentials
+2026-04-17T11:39:14,1568,AccessAttempt,HB-10010,Nia Patel,false,Granted,Valid credentials
+2026-04-17T11:47:55,1569,AccessAttempt,HB-10074,Aarav Bauer,false,Granted,Valid credentials
+2026-04-17T13:01:49,1570,AccessAttempt,HB-10094,Marco Chen,true,Granted,Valid credentials
+2026-04-17T14:24:27,1571,AccessAttempt,HB-10044,Freya Elkin,false,Granted,Valid credentials
+2026-04-17T14:32:29,1572,AccessAttempt,HB-10008,Jonas Moreau,false,Granted,Valid credentials
+2026-04-17T14:45:21,1573,AccessAttempt,HB-10048,Ezra Dagher,false,Granted,Valid credentials
+2026-04-17T15:00:23,1574,AccessAttempt,HB-10008,Jonas Moreau,true,Granted,Valid credentials
+2026-04-17T15:21:00,1575,AccessAttempt,HB-10028,Rhea Alvarez,false,Granted,Valid credentials
+2026-04-17T16:21:48,1576,AccessAttempt,HB-10060,Mina Pereira,false,Granted,Valid credentials
+2026-04-17T17:05:53,1577,AccessAttempt,HB-10094,Marco Chen,false,Granted,Valid credentials
+2026-04-17T17:29:30,1578,AccessAttempt,HB-10044,Freya Elkin,true,Denied,Restricted time
+2026-04-17T17:31:53,1579,AccessAttempt,HB-10065,Freya Uzun,false,Granted,Valid credentials
+2026-04-17T18:01:58,1580,AccessAttempt,HB-10003,Sana Nakamura,false,Granted,Valid credentials
+2026-04-17T18:05:56,1581,AccessAttempt,HB-10030,Mina Quintero,false,Granted,Valid credentials
+2026-04-17T18:45:23,1582,AccessAttempt,HB-10030,Mina Quintero,false,Granted,Valid credentials

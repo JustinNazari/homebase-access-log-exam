@@ -1,0 +1,18 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-16T07:14:18,8454,AccessAttempt,HB-10092,Marco Patel,true,Granted,Valid credentials
+2026-04-16T08:29:43,8455,AccessAttempt,HB-10069,Ezra Tanaka,true,Granted,Valid credentials
+2026-04-16T08:37:32,8456,AccessAttempt,HB-10035,Harriet Elkin,true,Granted,Valid credentials
+2026-04-16T08:40:24,8457,AccessAttempt,HB-10085,Omar Abioye,true,Granted,Valid credentials
+2026-04-16T08:53:29,8458,AccessAttempt,HB-10116,Xiomara Elkin,true,Granted,Valid credentials
+2026-04-16T10:35:23,8459,AccessAttempt,HB-10116,Xiomara Elkin,true,Granted,Valid credentials
+2026-04-16T10:42:06,8460,AccessAttempt,HB-10092,Marco Patel,false,Granted,Valid credentials
+2026-04-16T11:02:27,8461,AccessAttempt,HB-10085,Omar Abioye,true,Granted,Valid credentials
+2026-04-16T11:33:15,8462,AccessAttempt,HB-10024,Desmond Dudley,true,Granted,Valid credentials
+2026-04-16T13:31:36,8463,AccessAttempt,HB-10069,Ezra Tanaka,false,Granted,Valid credentials
+2026-04-16T13:34:02,8464,AccessAttempt,HB-10063,Jonas Ortega,false,Granted,Valid credentials
+2026-04-16T13:36:58,8465,AccessAttempt,HB-10049,Luca Okafor,false,Granted,Valid credentials
+2026-04-16T16:05:58,8466,AccessAttempt,HB-10113,Desmond Dyson,false,Granted,Valid credentials
+2026-04-16T16:46:17,8467,AccessAttempt,HB-10029,Wes Dagher,false,Granted,Valid credentials
+2026-04-16T18:10:59,8468,AccessAttempt,HB-10116,Xiomara Elkin,false,Granted,Valid credentials
+2026-04-16T18:13:08,8469,AccessAttempt,HB-10049,Luca Okafor,false,Granted,Valid credentials
+2026-04-16T18:35:08,8470,AccessAttempt,HB-10029,Wes Dagher,false,Granted,Valid credentials

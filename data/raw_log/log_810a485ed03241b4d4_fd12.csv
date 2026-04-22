@@ -1,0 +1,18 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-17T07:32:03,3513,AccessAttempt,HB-10085,Omar Abioye,false,Granted,Valid credentials
+2026-04-17T07:57:41,3514,AccessAttempt,HB-10024,Desmond Dudley,false,Granted,Valid credentials
+2026-04-17T08:39:37,3515,AccessAttempt,HB-10113,Desmond Dyson,false,Granted,Valid credentials
+2026-04-17T12:03:48,3516,AccessAttempt,HB-10086,Jonas Okafor,false,Granted,Valid credentials
+2026-04-17T12:03:54,3517,AccessAttempt,HB-10046,Paola Pereira,true,Granted,Valid credentials
+2026-04-17T12:26:07,3518,AccessAttempt,HB-10075,Delia Khalid,true,Granted,Valid credentials
+2026-04-17T12:41:39,3519,AccessAttempt,HB-10016,Theo Pereira,true,Granted,Valid credentials
+2026-04-17T12:43:10,3520,AccessAttempt,HB-10085,Omar Abioye,true,Granted,Valid credentials
+2026-04-17T13:38:19,3521,AccessAttempt,HB-10063,Jonas Ortega,false,Granted,Valid credentials
+2026-04-17T13:42:09,3522,AccessAttempt,HB-10029,Wes Dagher,false,Granted,Valid credentials
+2026-04-17T14:26:30,3523,AccessAttempt,HB-10000,Harriet Singh,false,Granted,Valid credentials
+2026-04-17T14:47:39,3524,AccessAttempt,HB-10016,Theo Pereira,true,Granted,Valid credentials
+2026-04-17T14:47:43,3525,AccessAttempt,HB-10046,Paola Pereira,true,Granted,Valid credentials
+2026-04-17T17:13:03,3526,AccessAttempt,HB-10116,Xiomara Elkin,true,Granted,Valid credentials
+2026-04-17T17:39:44,3527,AccessAttempt,HB-10049,Luca Okafor,false,Granted,Valid credentials
+2026-04-17T18:29:23,3528,AccessAttempt,HB-10092,Marco Patel,true,Granted,Valid credentials
+2026-04-17T18:43:48,3529,AccessAttempt,HB-10049,Luca Okafor,true,Granted,Valid credentials

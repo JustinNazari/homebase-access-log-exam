@@ -1,0 +1,21 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-17T07:38:22,1468,AccessAttempt,HB-10066,Noor Dyson,true,Granted,Valid credentials
+2026-04-17T07:40:20,1469,AccessAttempt,HB-10054,Mina Yamada,true,Granted,Valid credentials
+2026-04-17T07:46:21,1470,AccessAttempt,HB-10083,Theo Quintero,false,Granted,Valid credentials
+2026-04-17T08:05:07,1471,AccessAttempt,HB-10129,Oscar Dagher,true,Granted,Valid credentials
+2026-04-17T08:08:36,1472,AccessAttempt,HB-10013,Wes Uzun,true,Granted,Valid credentials
+2026-04-17T08:18:23,1473,AccessAttempt,HB-10140,Elliot Dudley,true,Granted,Valid credentials
+2026-04-17T09:01:38,1474,AccessAttempt,HB-10140,Elliot Dudley,false,Granted,Valid credentials
+2026-04-17T09:14:42,1475,AccessAttempt,HB-10102,Elliot Fong,true,Granted,Valid credentials
+2026-04-17T09:33:57,1476,AccessAttempt,HB-10043,Sienna Vaughn,true,Granted,Valid credentials
+2026-04-17T09:45:44,1477,AccessAttempt,HB-10111,Keiko Xu,false,Granted,Valid credentials
+2026-04-17T12:52:12,1478,AccessAttempt,HB-10115,Priya Pereira,true,Granted,Valid credentials
+2026-04-17T12:58:22,1479,AccessAttempt,HB-10133,Bea Elkin,false,Granted,Valid credentials
+2026-04-17T13:07:32,1480,AccessAttempt,HB-10102,Elliot Fong,false,Granted,Valid credentials
+2026-04-17T14:12:12,1481,AccessAttempt,HB-10115,Priya Pereira,false,Granted,Valid credentials
+2026-04-17T15:51:57,1482,AccessAttempt,HB-10129,Oscar Dagher,true,Granted,Valid credentials
+2026-04-17T16:01:06,1483,AccessAttempt,HB-10131,Farah Bauer,false,Granted,Valid credentials
+2026-04-17T16:42:15,1484,AccessAttempt,HB-10119,Quinn Walsh,true,Granted,Valid credentials
+2026-04-17T16:59:28,1485,AccessAttempt,HB-10071,Oscar Alvarez,true,Granted,Valid credentials
+2026-04-17T18:00:36,1486,AccessAttempt,HB-10013,Wes Uzun,true,Granted,Valid credentials
+2026-04-17T18:07:07,1487,AccessAttempt,HB-10129,Oscar Dagher,true,Granted,Valid credentials

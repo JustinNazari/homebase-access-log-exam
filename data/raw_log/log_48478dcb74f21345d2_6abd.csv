@@ -1,0 +1,14 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-15T08:29:35,2170,AccessAttempt,HB-10041,Diego Quintero,false,Granted,Valid credentials
+2026-04-15T08:31:28,2171,AccessAttempt,HB-10062,Jonas Harper,false,Granted,Valid credentials
+2026-04-15T08:45:56,2172,AccessAttempt,HB-10031,Xiomara Uzun,true,Granted,Valid credentials
+2026-04-15T10:45:20,2173,AccessAttempt,HB-10059,Soren Yamada,true,Granted,Valid credentials
+2026-04-15T11:19:47,2174,AccessAttempt,HB-10012,Ezra Elkin,false,Granted,Valid credentials
+2026-04-15T13:12:42,2175,AccessAttempt,HB-10076,Maeve Fong,false,Granted,Valid credentials
+2026-04-15T13:21:29,2176,AccessAttempt,HB-10047,Sienna Quintero,false,Granted,Valid credentials
+2026-04-15T13:37:54,2177,AccessAttempt,HB-10041,Diego Quintero,false,Granted,Valid credentials
+2026-04-15T15:52:51,2178,AccessAttempt,HB-10057,Amir Chen,false,Granted,Valid credentials
+2026-04-15T16:07:00,2179,AccessAttempt,HB-10049,Luca Okafor,false,Granted,Valid credentials
+2026-04-15T16:55:19,2180,AccessAttempt,HB-10117,Maeve Yamada,false,Granted,Valid credentials
+2026-04-15T17:31:56,2181,AccessAttempt,HB-10076,Maeve Fong,true,Granted,Valid credentials
+2026-04-15T17:48:53,2182,AccessAttempt,HB-10059,Soren Yamada,true,Granted,Valid credentials

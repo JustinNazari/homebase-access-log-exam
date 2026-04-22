@@ -1,0 +1,15 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-17T07:47:04,5802,AccessAttempt,HB-10047,Sienna Quintero,true,Granted,Valid credentials
+2026-04-17T08:03:29,5803,AccessAttempt,HB-10019,Luca Xu,false,Granted,Valid credentials
+2026-04-17T08:17:20,5804,AccessAttempt,HB-10059,Soren Yamada,true,Granted,Valid credentials
+2026-04-17T09:54:49,5805,AccessAttempt,HB-10076,Maeve Fong,false,Granted,Valid credentials
+2026-04-17T10:02:36,5806,AccessAttempt,HB-10059,Soren Yamada,true,Granted,Valid credentials
+2026-04-17T10:26:53,5807,AccessAttempt,HB-10104,Iris Yamada,false,Granted,Valid credentials
+2026-04-17T12:49:00,5808,AccessAttempt,HB-10123,Uma Okafor,false,Granted,Valid credentials
+2026-04-17T14:13:43,5809,AccessAttempt,HB-10057,Amir Chen,true,Granted,Valid credentials
+2026-04-17T14:28:49,5810,AccessAttempt,HB-10137,Sienna Abioye,true,Granted,Valid credentials
+2026-04-17T15:00:31,5811,AccessAttempt,HB-10070,Vera Elkin,false,Granted,Valid credentials
+2026-04-17T15:30:05,5812,AccessAttempt,HB-10037,Gabriel Pereira,false,Granted,Valid credentials
+2026-04-17T16:04:40,5813,AccessAttempt,HB-10062,Jonas Harper,false,Granted,Valid credentials
+2026-04-17T16:27:12,5814,AccessAttempt,HB-10059,Soren Yamada,true,Granted,Valid credentials
+2026-04-17T16:43:45,5815,AccessAttempt,HB-10104,Iris Yamada,false,Granted,Valid credentials

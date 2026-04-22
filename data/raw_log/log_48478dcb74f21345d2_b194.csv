@@ -1,0 +1,17 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-16T07:06:15,1419,AccessAttempt,HB-10019,Luca Xu,true,Granted,Valid credentials
+2026-04-16T09:17:33,1420,AccessAttempt,HB-10117,Maeve Yamada,true,Granted,Valid credentials
+2026-04-16T10:56:41,1421,AccessAttempt,HB-10062,Jonas Harper,false,Granted,Valid credentials
+2026-04-16T11:20:02,1422,AccessAttempt,HB-10117,Maeve Yamada,false,Granted,Valid credentials
+2026-04-16T11:27:21,1423,AccessAttempt,HB-10019,Luca Xu,true,Granted,Valid credentials
+2026-04-16T11:39:21,1424,AccessAttempt,HB-10080,Yusuf Pereira,false,Granted,Valid credentials
+2026-04-16T13:22:14,1425,AccessAttempt,HB-10062,Jonas Harper,true,Granted,Valid credentials
+2026-04-16T14:22:06,1426,AccessAttempt,HB-10080,Yusuf Pereira,true,Granted,Valid credentials
+2026-04-16T15:05:31,1427,AccessAttempt,HB-10104,Iris Yamada,false,Denied,Restricted time
+2026-04-16T15:56:52,1428,AccessAttempt,HB-10137,Sienna Abioye,true,Granted,Valid credentials
+2026-04-16T16:23:21,1429,AccessAttempt,HB-10117,Maeve Yamada,true,Granted,Valid credentials
+2026-04-16T16:54:59,1430,AccessAttempt,HB-10100,Gabriel Costa,true,Granted,Valid credentials
+2026-04-16T17:25:25,1431,AccessAttempt,HB-10080,Yusuf Pereira,false,Granted,Valid credentials
+2026-04-16T17:46:20,1432,AccessAttempt,HB-10012,Ezra Elkin,true,Granted,Valid credentials
+2026-04-16T18:04:39,1433,AccessAttempt,HB-10047,Sienna Quintero,true,Granted,Valid credentials
+2026-04-16T18:57:07,1434,AccessAttempt,HB-10041,Diego Quintero,false,Granted,Valid credentials

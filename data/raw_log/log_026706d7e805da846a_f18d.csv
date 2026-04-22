@@ -1,0 +1,11 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-14T07:47:57,2954,AccessAttempt,HB-10106,Xiomara Alvarez,true,Granted,Valid credentials
+2026-04-14T11:27:43,2955,AccessAttempt,HB-10124,Marco Costa,false,Granted,Valid credentials
+2026-04-14T12:01:18,2956,AccessAttempt,HB-10079,Zoe Dyson,true,Granted,Valid credentials
+2026-04-14T13:14:00,2957,AccessAttempt,HB-10030,Mina Quintero,false,Granted,Valid credentials
+2026-04-14T15:00:23,2958,AccessAttempt,HB-10148,Yara Alvarez,false,Granted,Valid credentials
+2026-04-14T16:23:42,2959,AccessAttempt,HB-10072,Keiko Rossi,true,Granted,Valid credentials
+2026-04-14T16:28:52,2960,AccessAttempt,HB-10077,Wes Tanaka,true,Granted,Valid credentials
+2026-04-14T16:55:15,2961,AccessAttempt,HB-10064,Uma Yamada,false,Granted,Valid credentials
+2026-04-14T17:19:53,2962,AccessAttempt,HB-10124,Marco Costa,true,Denied,Restricted time
+2026-04-14T17:26:09,2963,AccessAttempt,HB-10072,Keiko Rossi,true,Granted,Valid credentials

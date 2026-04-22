@@ -1,0 +1,12 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-16T08:15:28,1396,AccessAttempt,HB-10016,Theo Pereira,false,Granted,Valid credentials
+2026-04-16T08:46:38,1397,AccessAttempt,HB-10049,Luca Okafor,false,Granted,Valid credentials
+2026-04-16T08:58:57,1398,AccessAttempt,HB-10040,Sienna Alvarez,false,Granted,Valid credentials
+2026-04-16T09:21:50,1399,AccessAttempt,HB-10086,Jonas Okafor,false,Granted,Valid credentials
+2026-04-16T10:34:28,1400,AccessAttempt,HB-10026,Levi Alvarez,false,Granted,Valid credentials
+2026-04-16T11:22:34,1401,AccessAttempt,HB-10051,Omar Abioye,false,Denied,Restricted time
+2026-04-16T13:35:33,1402,AccessAttempt,HB-10051,Omar Abioye,false,Granted,Valid credentials
+2026-04-16T14:58:49,1403,AccessAttempt,HB-10075,Delia Khalid,false,Denied,Restricted time
+2026-04-16T15:36:21,1404,AccessAttempt,HB-10016,Theo Pereira,true,Granted,Valid credentials
+2026-04-16T15:53:19,1405,AccessAttempt,HB-10069,Ezra Tanaka,true,Granted,Valid credentials
+2026-04-16T17:14:21,1406,AccessAttempt,HB-10049,Luca Okafor,false,Granted,Valid credentials

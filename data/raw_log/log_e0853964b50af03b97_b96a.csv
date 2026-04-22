@@ -1,0 +1,21 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-15T08:02:48,9254,AccessAttempt,HB-10107,Bea Abioye,false,Granted,Valid credentials
+2026-04-15T08:15:57,9255,AccessAttempt,HB-10006,Diego Zhao,true,Granted,Valid credentials
+2026-04-15T08:18:17,9256,AccessAttempt,HB-10055,Marco Okafor,true,Granted,Valid credentials
+2026-04-15T08:19:34,9257,AccessAttempt,HB-10131,Farah Bauer,false,Granted,Valid credentials
+2026-04-15T08:22:12,9258,AccessAttempt,HB-10082,Yara Ortega,true,Granted,Valid credentials
+2026-04-15T08:50:09,9259,AccessAttempt,HB-10006,Diego Zhao,false,Granted,Valid credentials
+2026-04-15T08:50:30,9260,AccessAttempt,HB-10004,Mina Xu,false,Granted,Valid credentials
+2026-04-15T09:07:26,9261,AccessAttempt,HB-10131,Farah Bauer,true,Granted,Valid credentials
+2026-04-15T09:36:46,9262,AccessAttempt,HB-10123,Uma Okafor,true,Granted,Valid credentials
+2026-04-15T10:27:12,9263,AccessAttempt,HB-10119,Quinn Walsh,true,Granted,Valid credentials
+2026-04-15T10:55:52,9264,AccessAttempt,HB-10055,Marco Okafor,false,Granted,Valid credentials
+2026-04-15T11:42:28,9265,AccessAttempt,HB-10119,Quinn Walsh,true,Granted,Valid credentials
+2026-04-15T12:00:16,9266,AccessAttempt,HB-10133,Bea Elkin,false,Denied,Restricted time
+2026-04-15T13:42:41,9267,AccessAttempt,HB-10107,Bea Abioye,false,Granted,Valid credentials
+2026-04-15T14:36:22,9268,AccessAttempt,HB-10054,Mina Yamada,false,Granted,Valid credentials
+2026-04-15T14:49:38,9269,AccessAttempt,HB-10119,Quinn Walsh,false,Granted,Valid credentials
+2026-04-15T15:11:37,9270,AccessAttempt,HB-10129,Oscar Dagher,true,Granted,Valid credentials
+2026-04-15T17:25:52,9271,AccessAttempt,HB-10083,Theo Quintero,false,Granted,Valid credentials
+2026-04-15T17:50:37,9272,AccessAttempt,HB-10015,Harriet Lindgren,true,Granted,Valid credentials
+2026-04-15T17:58:06,9273,AccessAttempt,HB-10043,Sienna Vaughn,false,Granted,Valid credentials

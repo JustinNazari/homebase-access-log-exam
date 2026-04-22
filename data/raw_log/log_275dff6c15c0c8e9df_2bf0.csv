@@ -1,0 +1,20 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-17T07:06:35,7845,AccessAttempt,HB-10023,Zoe Walsh,true,Denied,Restricted time
+2026-04-17T08:31:39,7846,AccessAttempt,HB-10109,Diego Bauer,false,Granted,Valid credentials
+2026-04-17T09:32:57,7847,AccessAttempt,HB-10109,Diego Bauer,false,Granted,Valid credentials
+2026-04-17T09:44:12,7848,AccessAttempt,HB-10134,Sienna Dyson,true,Granted,Valid credentials
+2026-04-17T12:01:28,7849,AccessAttempt,HB-10120,Wes Bauer,false,Granted,Valid credentials
+2026-04-17T12:31:07,7850,AccessAttempt,HB-10110,Rhea Nakamura,true,Granted,Valid credentials
+2026-04-17T13:46:38,7851,AccessAttempt,HB-10042,Maeve Xu,false,Granted,Valid credentials
+2026-04-17T14:57:52,7852,AccessAttempt,HB-10145,Keiko Zhao,false,Granted,Valid credentials
+2026-04-17T15:37:55,7853,AccessAttempt,HB-10042,Maeve Xu,true,Granted,Valid credentials
+2026-04-17T15:58:11,7854,AccessAttempt,HB-10101,Levi Fraser,true,Granted,Valid credentials
+2026-04-17T16:44:15,7855,AccessAttempt,HB-10101,Levi Fraser,true,Granted,Valid credentials
+2026-04-17T17:29:03,7856,AccessAttempt,HB-10095,Zoe Fraser,false,Granted,Valid credentials
+2026-04-17T17:39:47,7857,AccessAttempt,HB-10109,Diego Bauer,false,Granted,Valid credentials
+2026-04-17T17:50:22,7858,AccessAttempt,HB-10042,Maeve Xu,false,Granted,Valid credentials
+2026-04-17T18:26:42,7859,AccessAttempt,HB-10009,Bea Lindgren,false,Granted,Valid credentials
+2026-04-17T18:37:57,7860,AccessAttempt,HB-10042,Maeve Xu,false,Granted,Valid credentials
+2026-04-17T18:40:03,7861,AccessAttempt,HB-10078,Iris Uzun,true,Granted,Valid credentials
+2026-04-17T18:41:01,7862,AccessAttempt,HB-10009,Bea Lindgren,false,Granted,Valid credentials
+2026-04-17T18:59:13,7863,AccessAttempt,HB-10009,Bea Lindgren,false,Granted,Valid credentials

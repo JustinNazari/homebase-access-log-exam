@@ -1,0 +1,266 @@
+{
+  "buildings": [
+    {
+      "name": "Market Street HQ",
+      "address": "425 Market Street, San Francisco, CA 94105",
+      "purpose": "Corporate Headquarters",
+      "coordinates": {
+        "lat": 37.7909,
+        "lon": -122.398
+      },
+      "numFloors": 9,
+      "cardReaders": [
+        {
+          "id": "71HFE86Y5R",
+          "location": "Main Entrance",
+          "floor": 1,
+          "model": "SecurePass XT100",
+          "accessLevelRequired": "IT Staff",
+          "maintenanceSchedule": "Monthly"
+        },
+        {
+          "id": "026706d7e805da846a",
+          "location": "Engineering Floor",
+          "floor": 4,
+          "model": "OmniKey Elite 400",
+          "accessLevelRequired": "All Staff",
+          "maintenanceSchedule": "Bi-annual"
+        },
+        {
+          "id": "2c3bb81e3c29b62179",
+          "location": "Executive Suite",
+          "floor": 8,
+          "model": "OmniKey Elite 400",
+          "accessLevelRequired": "IT Staff",
+          "maintenanceSchedule": "Quarterly"
+        },
+        {
+          "id": "6OHTNANMDH4A",
+          "location": "Elevator",
+          "model": "Red-Otis",
+          "accessLevelRequired": "Staff",
+          "maintenanceSchedule": "Quarterly"
+        },
+        {
+          "id": "YFATOHZEK3",
+          "location": "Rooftop Terrace",
+          "floor": 9,
+          "model": "SecurePass XT200",
+          "accessLevelRequired": "Employee",
+          "maintenanceSchedule": "Annual"
+        }
+      ]
+    },
+    {
+      "name": "Allen Center Tower",
+      "address": "1200 Smith Street, Houston, TX 77002",
+      "purpose": "Regional Office",
+      "coordinates": {
+        "lat": 29.758,
+        "lon": -95.37
+      },
+      "numFloors": 12,
+      "cardReaders": [
+        {
+          "id": "2KPH4DKDVP",
+          "location": "Lobby",
+          "floor": 1,
+          "model": "SecurePass M220",
+          "accessLevelRequired": "Employee",
+          "maintenanceSchedule": "Annual"
+        },
+        {
+          "id": "48478dcb74f21345d2",
+          "location": "Sales Floor",
+          "floor": 12,
+          "model": "OmniKey TimeSafe Mini 600",
+          "accessLevelRequired": "All Staff",
+          "maintenanceSchedule": "Quarterly"
+        },
+        {
+          "id": "TXGZ07YHL7IRA",
+          "location": "Elevator",
+          "model": "Red-Otis",
+          "accessLevelRequired": "IT Staff",
+          "maintenanceSchedule": "Bi-annual"
+        }
+      ]
+    },
+    {
+      "name": "Allen Center Annex",
+      "address": "1210 Smith Street, Houston, TX 77002",
+      "purpose": "Operations Annex",
+      "coordinates": {
+        "lat": 29.7583,
+        "lon": -95.3704
+      },
+      "numFloors": 3,
+      "cardReaders": [
+        {
+          "id": "e0853964b50af03b97",
+          "location": "Support Bullpen",
+          "floor": 2,
+          "model": "OmniKey Pro 320",
+          "accessLevelRequired": "Staff",
+          "maintenanceSchedule": "Quarterly"
+        },
+        {
+          "id": "F55V4Y88UZ",
+          "location": "Server Room",
+          "floor": 3,
+          "model": "SecurePass XT200",
+          "accessLevelRequired": "All Staff",
+          "maintenanceSchedule": "Monthly"
+        },
+        {
+          "id": "XRDYCJPNSXS7F",
+          "location": "Elevator",
+          "model": "Red-Otis",
+          "accessLevelRequired": "All Staff",
+          "maintenanceSchedule": "Annual"
+        }
+      ]
+    },
+    {
+      "name": "Westchase Operations Center",
+      "address": "10777 Westheimer Road, Houston, TX 77042",
+      "purpose": "Operations & Logistics",
+      "coordinates": {
+        "lat": 29.735,
+        "lon": -95.558
+      },
+      "numFloors": 2,
+      "cardReaders": [
+        {
+          "id": "E4L1ZEE043",
+          "location": "Warehouse Entry",
+          "floor": 1,
+          "model": "SecurePass XT200",
+          "accessLevelRequired": "Staff",
+          "maintenanceSchedule": "Bi-annual"
+        },
+        {
+          "id": "21a278f64f7fd633db",
+          "location": "Dispatch Office",
+          "floor": 2,
+          "model": "OmniKey TimeSafe Mini 600",
+          "accessLevelRequired": "Employee",
+          "maintenanceSchedule": "Bi-annual"
+        },
+        {
+          "id": "T363PL6FCCYS8",
+          "location": "Elevator",
+          "model": "Red-Otis",
+          "accessLevelRequired": "Staff",
+          "maintenanceSchedule": "Annual"
+        }
+      ]
+    },
+    {
+      "name": "Union Station Office",
+      "address": "1701 Wynkoop Street, Denver, CO 80202",
+      "purpose": "Customer Experience",
+      "coordinates": {
+        "lat": 39.7527,
+        "lon": -105.0001
+      },
+      "numFloors": 3,
+      "cardReaders": [
+        {
+          "id": "RBHTF4SZ63",
+          "location": "Main Entry",
+          "floor": 1,
+          "model": "SecurePass XT100",
+          "accessLevelRequired": "Staff",
+          "maintenanceSchedule": "Monthly"
+        },
+        {
+          "id": "275dff6c15c0c8e9df",
+          "location": "CX Floor",
+          "floor": 3,
+          "model": "OmniKey Bravo 1000",
+          "accessLevelRequired": "Employee",
+          "maintenanceSchedule": "Bi-annual"
+        },
+        {
+          "id": "ID3Y3K33UWXA",
+          "location": "Elevator",
+          "model": "Red-Otis",
+          "accessLevelRequired": "All Staff",
+          "maintenanceSchedule": "Bi-annual"
+        }
+      ]
+    },
+    {
+      "name": "LoDo Annex",
+      "address": "1625 Wazee Street, Denver, CO 80202",
+      "purpose": "Engineering Satellite",
+      "coordinates": {
+        "lat": 39.7503,
+        "lon": -104.9988
+      },
+      "numFloors": 2,
+      "cardReaders": [
+        {
+          "id": "125227c3712da86a78",
+          "location": "Open Workspace",
+          "floor": 2,
+          "model": "OmniKey TimeSafe Mini 600",
+          "accessLevelRequired": "Employee",
+          "maintenanceSchedule": "Monthly"
+        },
+        {
+          "id": "8JTK40T64Y",
+          "location": "Lab",
+          "floor": 1,
+          "model": "SecurePass XT200",
+          "accessLevelRequired": "IT Staff",
+          "maintenanceSchedule": "Bi-annual"
+        }
+      ]
+    },
+    {
+      "name": "King West Office",
+      "address": "325 King Street West, Toronto, ON M5V 1J5",
+      "purpose": "Regional Office - Canada",
+      "coordinates": {
+        "lat": 43.6447,
+        "lon": -79.395
+      },
+      "numFloors": 6,
+      "cardReaders": [
+        {
+          "id": "WG8M4FNIAS",
+          "location": "Lobby",
+          "floor": 1,
+          "model": "SecurePass M110",
+          "accessLevelRequired": "Staff",
+          "maintenanceSchedule": "Annual"
+        },
+        {
+          "id": "09348334896a68f812",
+          "location": "Main Floor",
+          "floor": 4,
+          "model": "OmniKey TimeSafe Mini 600",
+          "accessLevelRequired": "Employee",
+          "maintenanceSchedule": "Annual"
+        },
+        {
+          "id": "810a485ed03241b4d4",
+          "location": "Product Floor",
+          "floor": 6,
+          "model": "OmniKey Pro 320",
+          "accessLevelRequired": "All Staff",
+          "maintenanceSchedule": "Bi-annual"
+        },
+        {
+          "id": "N2MDF6MZQ9FAB",
+          "location": "Elevator",
+          "model": "Red-Otis",
+          "accessLevelRequired": "Employee",
+          "maintenanceSchedule": "Annual"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+datetime,event_id,event_type,card_id,employee_name,photo_captured,access_result,reason
+2026-04-15T07:38:08,3675,AccessAttempt,HB-10120,Wes Bauer,false,Granted,Valid credentials
+2026-04-15T07:41:19,3676,AccessAttempt,HB-10109,Diego Bauer,true,Granted,Valid credentials
+2026-04-15T08:20:54,3677,AccessAttempt,HB-10022,Amir Lindgren,false,Granted,Valid credentials
+2026-04-15T08:58:57,3678,AccessAttempt,HB-10101,Levi Fraser,true,Granted,Valid credentials
+2026-04-15T09:03:00,3679,AccessAttempt,HB-10137,Sienna Abioye,false,Granted,Valid credentials
+2026-04-15T09:17:49,3680,AccessAttempt,HB-10042,Maeve Xu,false,Granted,Valid credentials
+2026-04-15T09:44:58,3681,AccessAttempt,HB-10098,Lena Vaughn,true,Granted,Valid credentials
+2026-04-15T10:51:19,3682,AccessAttempt,HB-10134,Sienna Dyson,true,Granted,Valid credentials
+2026-04-15T12:04:02,3683,AccessAttempt,HB-10098,Lena Vaughn,true,Granted,Valid credentials
+2026-04-15T12:41:58,3684,AccessAttempt,HB-10009,Bea Lindgren,false,Granted,Valid credentials
+2026-04-15T13:20:59,3685,AccessAttempt,HB-10109,Diego Bauer,true,Granted,Valid credentials
+2026-04-15T13:44:06,3686,AccessAttempt,HB-10134,Sienna Dyson,true,Granted,Valid credentials
+2026-04-15T13:46:29,3687,AccessAttempt,HB-10120,Wes Bauer,true,Granted,Valid credentials
+2026-04-15T13:51:11,3688,AccessAttempt,HB-10110,Rhea Nakamura,false,Denied,Restricted time
+2026-04-15T14:31:32,3689,AccessAttempt,HB-10145,Keiko Zhao,false,Granted,Valid credentials
+2026-04-15T14:33:12,3690,AccessAttempt,HB-10042,Maeve Xu,false,Granted,Valid credentials
+2026-04-15T14:51:55,3691,AccessAttempt,HB-10095,Zoe Fraser,false,Granted,Valid credentials
+2026-04-15T14:58:29,3692,AccessAttempt,HB-10101,Levi Fraser,true,Granted,Valid credentials
+2026-04-15T15:13:48,3693,AccessAttempt,HB-10078,Iris Uzun,true,Granted,Valid credentials
+2026-04-15T15:23:33,3694,AccessAttempt,HB-10110,Rhea Nakamura,false,Granted,Valid credentials
+2026-04-15T18:13:57,3695,AccessAttempt,HB-10095,Zoe Fraser,false,Granted,Valid credentials
